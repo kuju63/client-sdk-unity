@@ -1,3 +1,28 @@
+# LiveKit Unity SDK without OpenH264 and FFmpeg
+
+This fork is SDK 2.2.0 with other native libraries. The C# code is unchanged
+except for the version string.
+
+- Only Windows x64 and macOS arm64 are included.
+- `livekit_ffi` is built from
+  [kuju63/rust-sdks](https://github.com/kuju63/rust-sdks/tree/2ee5d35) and
+  [kuju63/libwebrtc](https://github.com/kuju63/libwebrtc/tree/f6a3f71b4949170c9f38688a9c3df272f392f8f7)
+  (`rtc_use_h264=false`), by
+  [this run](https://github.com/kuju63/rust-sdks/actions/runs/52537601083).
+  It holds no OpenH264 and no FFmpeg. H.264 goes through the codecs of the OS
+  (Media Foundation, VideoToolbox). VP8, VP9 and AV1 are as upstream.
+- The licenses of each library are in the `LICENSE.md` beside it.
+- Do not run `Scripts~/download_libs.py`: it puts the upstream libraries back.
+
+| File | SHA-256 |
+|---|---|
+| `ffi-windows-x86_64/livekit_ffi.dll` | `0f0fbf6489f291956ea70e95ce34fc655c4a50297add9b1351e23999a9c1b5f0` |
+| `ffi-macos-arm64/liblivekit_ffi.dylib` | `7c25d683e443d531cab1581b3020e6a46920c04e0af6f4681ff283494ed7d5b9` |
+
+The upstream README follows.
+
+---
+
 
 <!--BEGIN_BANNER_IMAGE-->
 

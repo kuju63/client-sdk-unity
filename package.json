@@ -1,6 +1,6 @@
 {
   "name": "io.livekit.livekit-sdk",
-  "version": "2.2.0",
+  "version": "2.2.0-tmeet.1",
   "displayName": "LiveKit SDK",
   "description": "LiveKit",
   "unity": "2022.3",
